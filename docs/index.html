@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nvidia stock pitch deck: the story behind the slides</title>
+<style>
+body { font-family: Georgia, serif; line-height: 1.55; color: #1a1a1a;
+  max-width: 960px; margin: 0 auto; padding: 24px; background: #fdfdf8; }
+h1 { font-size: 2em; line-height: 1.2; color: #076547; }
+h2 { color: #076547; border-bottom: 2px solid #076547; padding-bottom: 6px; }
+h3 { color: #2e5f8a; }
+.slide { background: white; border: 1px solid #ccc; border-radius: 8px;
+  padding: 28px 32px; margin: 28px 0; box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  min-height: 520px; position: relative; }
+.slide .num { position: absolute; top: 14px; right: 20px; color: #8a8a8a;
+  font-size: 0.9em; }
+.slide .kicker { color: #076547; font-weight: bold; letter-spacing: 1px;
+  text-transform: uppercase; font-size: 0.85em; }
+figure { margin: 18px 0; }
+img { max-width: 100%; height: auto; border: 1px solid #ccc; }
+figcaption { font-size: 0.85em; color: #555; margin-top: 6px; }
+table { border-collapse: collapse; width: 100%; margin: 16px 0; font-size: 0.95em; }
+th, td { border: 1px solid #bbb; padding: 8px; text-align: left; }
+th { background: #076547; color: white; }
+.lead { font-size: 1.15em; }
+.answer { background: #e8f5ee; border-left: 4px solid #076547; padding: 14px; }
+.warn { background: #fff3e0; border-left: 4px solid #b3402e; padding: 14px; }
+.big { font-size: 2.2em; color: #076547; font-weight: bold; }
+.red { color: #b3402e; font-weight: bold; }
+nav a { margin-right: 14px; color: #076547; }
+.half { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+@media print {
+  body { background: white; padding: 0; }
+  .slide { box-shadow: none; page-break-after: always; margin: 0;
+    border: none; min-height: auto; }
+  nav { display: none; }
+}
+</style>
+</head>
+<body>
+<nav><a href="#question">The question</a><a href="#company">Company</a>
+<a href="#industry">Industry</a><a href="#valuation">Valuation</a>
+<a href="#target">Target</a><a href="#verdict">Verdict</a>
+<a href="deck.html">The 10-slide deck</a></nav>
+<h1>Nvidia (NVDA): a great company at a demanding price</h1>
+<p class="lead">I am Jesus Avalos. This is Project 02 of my three finance portfolio projects,
+the 10-slide Nvidia pitch deck. Project 01 valued Nvidia with a discounted cash flow.
+Project 03 studied the semiconductor industry. This project puts the two together the
+way an equity analyst would pitch a stock, in ten slides, with every number traced
+to its source.</p>
+<p class="answer"><strong>The answer, in one line:</strong> the business is superb, the
+price is the problem. My DCF says $58.23 a share. Exit multiples say $137.77 to
+$193.96. The market closed at $149.30 on November 25, 2026. Base price target $138,
+range $58 to $194, verdict Hold.</p>
+
+<h2 id="question">The question</h2>
+<p>After the DCF, I had a number and a problem. The number was $58.23. The problem was
+that the market said $149.30. A pitch deck forces me to answer the question the DCF
+alone cannot: is the market wrong, is my discount rate wrong, or is there a second
+way to value the same company that lands closer to the market? The deck answers it
+with both methods on the table, and it does not smooth the tension away.</p>
+
+<h2 id="company">Chapter 1. The company and its financials</h2>
+<p>Notebook 01. Revenue was $215,938 million in fiscal 2026, up 65.5 percent, after
+114.2 percent in fiscal 2025 and 125.9 percent in fiscal 2024. Data Center was
+$193,737 million, 89.7 percent of revenue. The gross margin was 71.1 percent, the
+operating margin 60.4 percent, net income was $120,067 million, and free cash flow
+was $96,676 million, 44.8 percent of revenue. Nvidia also spent $40,086 million
+buying back its own shares in fiscal 2026.</p>
+<figure><img src="charts/01_revenue_growth.png" alt="Nvidia revenue, FY2022 to FY2026. Source: Nvidia 10-K filings, SEC EDGAR, via my DCF project."><figcaption>Nvidia revenue, FY2022 to FY2026. Source: Nvidia 10-K filings, SEC EDGAR, via my DCF project.</figcaption></figure>
+<figure><img src="charts/02_revenue_mix.png" alt="Revenue by market, FY2022 to FY2026. Source: Nvidia 10-K filings, SEC EDGAR, via my DCF project."><figcaption>Revenue by market, FY2022 to FY2026. Source: Nvidia 10-K filings, SEC EDGAR, via my DCF project.</figcaption></figure>
+<figure><img src="charts/03_margins_and_fcf.png" alt="Margins and free cash flow, FY2022 to FY2026. Source: Nvidia 10-K filings, SEC EDGAR, via my DCF project."><figcaption>Margins and free cash flow, FY2022 to FY2026. Source: Nvidia 10-K filings, SEC EDGAR, via my DCF project.</figcaption></figure>
+
+<h2 id="industry">Chapter 2. The industry and the peers</h2>
+<p>Notebook 02. Global semiconductor sales hit $791.7 billion in 2025, up 25.6 percent
+from $630.5 billion in 2024 (SIA, February 6, 2026). Logic was $301.9 billion and
+memory was $223.1 billion, 66.3 percent of the market together. Gartner's final
+ranking for 2024 puts Nvidia first at $76.7 billion, 11.7 percent share, up 120.1
+percent, ahead of Samsung at $65.7 billion and Intel at $49.8 billion. TSMC held
+69.9 percent of foundry revenue in 2025 (TrendForce, March 2026). On margins, Nvidia
+leads its peers: 71.1 percent gross and 60.4 percent operating in fiscal 2026, against
+Broadcom at 67.8 percent gross in fiscal 2025 and Intel at 34.8 percent gross with a
+negative 4.2 percent operating margin.</p>
+<figure><img src="charts/04_industry_market.png" alt="Global semiconductor sales, SIA. Source: SIA press release, Feb 6, 2026."><figcaption>Global semiconductor sales, SIA. Source: SIA press release, Feb 6, 2026.</figcaption></figure>
+<figure><img src="charts/05_top_vendors.png" alt="Top 10 semiconductor vendors, 2024. Source: Gartner final results, Apr 10, 2025."><figcaption>Top 10 semiconductor vendors, 2024. Source: Gartner final results, Apr 10, 2025.</figcaption></figure>
+<figure><img src="charts/06_peer_margins.png" alt="Peer margins, latest reported year each. Nvidia FY2026, TSMC, Broadcom, Intel and AMD FY2025, ASML FY2024. Source: semiconductor deep dive."><figcaption>Peer margins, latest reported year each. Nvidia FY2026, TSMC, Broadcom, Intel and AMD FY2025, ASML FY2024. Source: semiconductor deep dive.</figcaption></figure>
+
+<h2 id="valuation">Chapter 3. The valuation, rebuilt</h2>
+<p>Notebook 03. I rebuilt the DCF from my Project 01 and it matches exactly. WACC
+16.06 percent, from a cost of equity of 16.10 percent: a 4.85 percent risk free rate
+plus a beta of 2.25 times a 5 percent equity risk premium. Forecast free cash flow
+grows from $126,686 million in fiscal 2027 to $222,458 million in fiscal 2031. The
+present value of those five years is $565,828 million. The terminal value is
+$1,681,222 million, worth $798,292 million today, 58.5 percent of the enterprise
+value. Enterprise value is $1,364,120 million, equity value is $1,415,264 million,
+and the implied share price is $58.23 on 24,304 million shares.</p>
+<figure><img src="charts/07_valuation_bridge.png" alt="DCF bridge, $ billions. Source: DCF rebuild in notebook 03, from my DCF project."><figcaption>DCF bridge, $ billions. Source: DCF rebuild in notebook 03, from my DCF project.</figcaption></figure>
+
+<h2 id="target">Chapter 4. Sensitivity and the target</h2>
+<p>Notebook 04. At a 10 percent WACC the DCF price would be $107.17. At 20 percent it
+would be $44.75. Terminal growth barely moves it. The market price implies a WACC of
+about 7.92 percent on my cash flows. The exit multiple check values fiscal 2031
+EBITDA of $287,622 million at a multiple: $81.58 at 10 times, $109.67 at 15 times,
+$137.77 at 20 times, $165.87 at 25 times, and $193.96 at 30 times. I set the base
+target at the 20 times price, $137.77, rounded to $138, with a range of $58 to $194.</p>
+<figure><img src="charts/08_target_range.png" alt="Price target range vs market close. Source: notebook 04, recomputed from the DCF forecast."><figcaption>Price target range vs market close. Source: notebook 04, recomputed from the DCF forecast.</figcaption></figure>
+
+<h2 id="verdict">Chapter 5. The verdict</h2>
+<p>Notebook 05. Every headline number on the ten slides was checked against the source
+file it came from, and all checks pass. The verdict is Hold at $149.30. The market
+sits inside the exit range and far above the DCF, so there is no simple buy or sell.
+I would get more interested near $138 or below, and I would change my mind if the
+beta case or the growth case moved. This is a learning portfolio project, not
+investment advice.</p>
+
+<div class="warn"><strong>The honest limits, read this before you quote a price.</strong>
+The DCF price depends entirely on its assumptions, above all the beta of 2.25 and the
+forecast that revenue growth fades from 35 percent to 8 percent over five years. The
+valuation date is November 25, 2026, and fiscal 2027 quarterly results are not used.
+Peer fiscal years differ, so peer comparisons use the latest reported year for each
+company. SIA and Gartner measure the market differently, so their totals are never
+mixed in one calculation. The SIA projection of roughly $1 trillion in 2026 is a
+projection, not a fact.</div>
+
+<p><a href="deck.html">Read the 10-slide deck</a>. Full sources are in PROVENANCE.md,
+assumptions and verification in BUILD_REPORT.md.</p>
+</body>
+</html>

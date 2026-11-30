@@ -1,0 +1,4 @@
+year,total_sales_usd_bn_sia_wsts,total_revenue_usd_bn_gartner,growth_pct_sia_wsts,source,notes
+2023,526.9,542.1,,WSTS Fall 2024 forecast table (SIA/WSTS sales total); Gartner final results April 10 2025,"SIA/WSTS and Gartner measure the market differently,  so the two totals are close but not identical. Do not mix them in one calculation."
+2024,630.5,655.9,19.7,SIA press release Feb 6 2026 for 630.5; Gartner final results April 10 2025 for 655.9,Growth 19.7 percent is my calculation from 630.5 divided by 526.9. WSTS Fall 2024 put the 2024 total at 626.9 on an earlier vintage.
+2025,791.7,793.0,25.6,SIA press release Feb 6 2026 for 791.7 and 25.6 percent; Gartner preliminary estimate Jan 2026 for 793.0,"Gartner 2025 figure is a preliminary estimate,  not a final result. SIA 2025 total is the reported full year result."

@@ -1,0 +1,8 @@
+metric,value,source,year
+wacc_pct,16.06,"CAPM rebuild, Nov 25, 2026",2026
+pv_forecast_fcf_usd_m,565828.0,DCF rebuild,2026
+terminal_value_usd_m,1681222.0,DCF rebuild,2026
+enterprise_value_usd_m,1364120.0,DCF rebuild,2026
+equity_value_usd_m,1415264.0,DCF rebuild,2026
+implied_share_price_usd,58.23,DCF rebuild,2026
+fy2031_ebitda_usd_m,287622.0,"DCF rebuild, EBIT plus depreciation",2031

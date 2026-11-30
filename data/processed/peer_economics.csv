@@ -1,0 +1,7 @@
+company,fiscal_year,total_revenue_usd_bn,gross_margin_pct,operating_margin_pct,net_income_usd_bn,capex_usd_bn,currency,source,year
+NVIDIA,FY2026,215.9,71.1,60.4,120.1,,USD,"My DCF project (SEC EDGAR 10-K filed Feb 25 2026), cross-checked in notebook 04",FY2026
+TSMC,FY2025,122.9,59.9,50.8,55.2,40.9,USD,"TSMC 20-F and 6-K as compiled in secondary summaries, Nov 2026; gross margin 59.9 matches TSMC annual report",FY2025
+Broadcom,FY2025,63.9,67.8,39.9,23.1,,USD,Secondary summary of FY2025 annual filings Nov 2026,FY2025
+Intel,FY2025,52.9,34.8,-4.2,-0.3,,USD,Secondary summary of FY2025 annual filings Nov 2026,FY2025
+AMD,FY2025,34.6,49.5,10.7,4.3,,USD,Secondary summary of FY2025 annual filings Nov 2026,FY2025
+ASML,FY2024,28.3,51.3,,,7.6,EUR,ASML FY2024 results as reported in company coverage 2025 and 2026; revenue and net income in euros,FY2024

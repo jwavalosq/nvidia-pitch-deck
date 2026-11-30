@@ -1,0 +1,13 @@
+rank,vendor,revenue_usd_mn_2024,share_pct_2024,revenue_usd_mn_2023,growth_pct,source,year
+1.0,NVIDIA,76692,11.7,34846,120.1,Gartner final results April 10 2025,2024
+2.0,Samsung Electronics,65697,10.0,40868,60.8,Gartner final results April 10 2025,2024
+3.0,Intel,49804,7.6,49427,0.8,Gartner final results April 10 2025,2024
+4.0,SK hynix,44186,6.7,23077,91.5,Gartner final results April 10 2025,2024
+5.0,Qualcomm,32976,5.0,29229,12.8,Gartner final results April 10 2025,2024
+6.0,Broadcom,27801,4.2,25613,8.5,Gartner final results April 10 2025,2024
+7.0,Micron Technology,27619,4.2,16153,71.0,Gartner final results April 10 2025,2024
+8.0,AMD,24127,3.7,22307,8.2,Gartner final results April 10 2025,2024
+9.0,Apple,20510,3.1,18052,13.6,Gartner final results April 10 2025,2024
+10.0,MediaTek,15934,2.4,13451,18.5,Gartner final results April 10 2025,2024
+,Total market,655882,100.0,542054,21.0,Gartner final results April 10 2025,2024
+,Others outside top 10,270536,41.2,269031,0.6,Gartner final results April 10 2025,2024

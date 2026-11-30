@@ -1,0 +1,7 @@
+metric,value,source,year
+global_sales_2025_usd_bn,791.7,"SIA, Feb 6, 2026",2025
+global_sales_growth_2025_pct,25.6,"SIA, Feb 6, 2026",2025
+logic_plus_memory_share_2025_pct,66.3,"SIA, Feb 6, 2026, computed",2025
+nvidia_vendor_revenue_2024_usd_m,76692.0,"Gartner final results, Apr 10, 2025",2024
+nvidia_vendor_share_2024_pct,11.7,"Gartner final results, Apr 10, 2025",2024
+tsmc_foundry_share_2025_pct,69.9,"TrendForce, Mar 2026",2025

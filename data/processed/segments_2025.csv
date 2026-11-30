@@ -1,0 +1,5 @@
+category,sales_usd_bn,share_pct,source,year
+Logic,301.9,38.1,SIA press release Feb 6 2026,2025
+Memory,223.1,28.2,SIA press release Feb 6 2026,2025
+All other categories combined (computed residual),266.7,33.7,Computed: 791.7 total minus 301.9 logic minus 223.1 memory,2025
+Total,791.7,100.0,SIA press release Feb 6 2026,2025

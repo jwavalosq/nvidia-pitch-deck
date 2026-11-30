@@ -1,0 +1,12 @@
+metric,deck_value,source_value,passed
+implied_share_price_usd,58.23,58.231737125979976,True
+enterprise_value_usd_m,1364120.0,1364120.1391098173,True
+equity_value_usd_m,1415264.0,1415264.1391098173,True
+market_price_usd,149.3,149.3,True
+wacc_pct,16.06,16.062691530261873,True
+exit_20x_price_usd,137.77,137.77124697131646,True
+exit_30x_price_usd,193.96,193.96406698778057,True
+revenue_fy2026_usd_m,215938.0,215938.0,True
+free_cash_flow_fy2026_usd_m,96676.0,96676.0,True
+gross_margin_fy2026_pct,71.1,71.06808435754708,True
+operating_margin_fy2026_pct,60.4,60.38168363141272,True

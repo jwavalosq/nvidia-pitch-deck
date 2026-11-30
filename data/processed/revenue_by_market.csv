@@ -1,0 +1,6 @@
+fiscal_year,fiscal_year_end,data_center,gaming,professional_visualization,automotive,oem_and_other,total_revenue,source,filing,data_center_share_pct,gaming_share_pct,year
+FY2022,2022-01-30,10613,12462,2111,566,1162,26914,"Nvidia 10-K filings, SEC EDGAR CIK 1045810, via dcf-valuation-nvidia",10-K filed 2024-02-21,39.43300884298135,46.30303931039607,2022
+FY2023,2023-01-29,15005,9067,1544,903,455,26974,"Nvidia 10-K filings, SEC EDGAR CIK 1045810, via dcf-valuation-nvidia",10-K filed 2024-02-21,55.62764143249055,33.61385037443464,2023
+FY2024,2024-01-28,47525,10447,1553,1091,306,60922,"Nvidia 10-K filings, SEC EDGAR CIK 1045810, via dcf-valuation-nvidia",10-K filed 2026-02-25,78.00958602803586,17.148156659334887,2024
+FY2025,2025-01-26,115186,11350,1878,1694,389,130497,"Nvidia 10-K filings, SEC EDGAR CIK 1045810, via dcf-valuation-nvidia",10-K filed 2026-02-25,88.26716322980604,8.69751795060423,2025
+FY2026,2026-01-25,193737,16042,3191,2349,619,215938,"Nvidia 10-K filings, SEC EDGAR CIK 1045810, via dcf-valuation-nvidia",10-K filed 2026-02-25,89.718808176421,7.428984245477868,2026

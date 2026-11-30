@@ -1,0 +1,10 @@
+metric,value,source,year
+revenue_fy2026_usd_m,215938.0,Nvidia FY2026 10-K via DCF project,2026
+data_center_fy2026_usd_m,193737.0,Nvidia FY2026 10-K via DCF project,2026
+data_center_share_fy2026_pct,89.7,Nvidia FY2026 10-K via DCF project,2026
+gross_margin_fy2026_pct,71.1,Nvidia FY2026 10-K via DCF project,2026
+operating_margin_fy2026_pct,60.4,Nvidia FY2026 10-K via DCF project,2026
+net_income_fy2026_usd_m,120067.0,Nvidia FY2026 10-K via DCF project,2026
+free_cash_flow_fy2026_usd_m,96676.0,Nvidia FY2026 10-K via DCF project,2026
+revenue_cagr_fy2022_fy2026_pct,68.3,"Computed from 10-K revenue, FY2022 to FY2026",2026
+share_repurchases_fy2026_usd_m,40086.0,Nvidia FY2026 10-K via DCF project,2026

@@ -1,0 +1,17 @@
+slide,metric,value,source,year
+02 Thesis,base_price_target_usd,138,"Notebook 04, exit 20x FY2031 EBITDA, $137.77 rounded",2026
+02 Thesis,target_range_usd,58.23 to 193.96,"Notebook 04, DCF to exit 30x",2026
+03 Company,revenue_fy2026_usd_m,215938,Nvidia FY2026 10-K via DCF project,2026
+03 Company,data_center_share_fy2026_pct,89.7,Nvidia FY2026 10-K via DCF project,2026
+04 Industry,global_sales_2025_usd_bn,791.7,"SIA, Feb 6, 2026",2025
+04 Industry,nvidia_vendor_share_2024_pct,11.7,"Gartner final results, Apr 10, 2025",2024
+04 Industry,tsmc_foundry_share_2025_pct,69.9,"TrendForce, Mar 2026",2025
+05 Financials,free_cash_flow_fy2026_usd_m,96676,Nvidia FY2026 10-K via DCF project,2026
+05 Financials,net_income_fy2026_usd_m,120067,Nvidia FY2026 10-K via DCF project,2026
+06 Valuation,implied_share_price_usd,58.23,"DCF rebuild, notebook 03",2026
+06 Valuation,wacc_pct,16.06,"CAPM rebuild, notebook 03",2026
+06 Valuation,terminal_value_share_of_ev_pct,58.5,"DCF rebuild, notebook 03",2026
+09 Target,exit_20x_price_usd,137.77,"Notebook 04, exit multiple check",2026
+09 Target,exit_30x_price_usd,193.96,"Notebook 04, exit multiple check",2026
+09 Target,market_implied_wacc_pct,7.92,"Notebook 04, bisection on DCF cash flows",2026
+10 Verdict,verdict,Hold at $149.30,"Judgement from the range in notebook 04, not a computed value",2026
