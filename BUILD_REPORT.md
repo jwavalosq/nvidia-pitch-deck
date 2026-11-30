@@ -1,8 +1,6 @@
 # Build report: Nvidia stock pitch deck
 
-Built locally on November 29 and 30, 2026. Local build only. Not published to
-GitHub, not posted to LinkedIn, nothing submitted. Publish only on an explicit go
-from Jesus.
+Built locally on November 29 and 30, 2026. Published at github.com/jwavalosq/nvidia-pitch-deck, story site https://jwavalosq.github.io/nvidia-pitch-deck/.
 
 ## Headline result
 
